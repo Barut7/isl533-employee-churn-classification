@@ -1,0 +1,47 @@
+Satir x Sutun: (1187, 10)
+Bulunan Sutun Adlari: ['cinsiyet', 'yas', 'cocuksayisi', 'medenidurum', 'egitimdurumu', 'sehir', 'trend', 'ortalama', 'cv', 'ayrilmadurumu']
+
+--- Sutun Tipleri ---
+cinsiyet          object
+yas                int64
+cocuksayisi        int64
+medenidurum       object
+egitimdurumu      object
+sehir             object
+trend            float64
+ortalama         float64
+cv               float64
+ayrilmadurumu      int64
+
+--- Eksik Degerler ---
+cinsiyet         0
+yas              0
+cocuksayisi      0
+medenidurum      0
+egitimdurumu     0
+sehir            0
+trend            0
+ortalama         0
+cv               0
+ayrilmadurumu    0
+
+--- Hedef Degisken (ayrilmadurumu) Sayilari ---
+ayrilmadurumu
+1    702
+0    485
+
+--- Hedef Degisken (ayrilmadurumu) Oranlari ---
+ayrilmadurumu
+1    0.5914
+0    0.4086
+
+--- Egitim Durumu (egitimdurumu) Degerleri ---
+['Ortaokul', 'Lise', 'Yüksekokul', 'Üniversite', 'ilkokul']
+
+--- Benzersiz Sehir (sehir) Sayisi: 5 ---
+sehir
+DIGER       530
+ISTANBUL    468
+ANKARA       72
+IZMIR        65
+BURSA        52
