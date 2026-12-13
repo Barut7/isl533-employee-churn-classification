@@ -1,4 +1,4 @@
-﻿# ISL 533 - Veri Madenciliği | Ödev-I: Çalışan İşten Ayrılma Eğilimi Sınıflandırması
+﻿# ISL 533 - Veri Madenciliği | Ödev-II: Çalışan İşten Ayrılma Eğilimi Sınıflandırması
 
 Bu depo, **ISL 533 - Veri Madenciliği** dersi **Ödev-I** kapsamında perakende sektöründe görev yapan satış temsilcilerinin işten ayrılma eğilimini (`ayrilmadurumu`) tahmin etmek amacıyla geliştirilen uçtan uca, veri sızıntısız (*leakage-free*) Python sınıflandırma hattını ve deneysel çıktıları içermektedir.
 
@@ -93,20 +93,9 @@ Model, işten ayrılan 702 personelin **561'ini (%79.9)** doğru tespit ederek i
 
 Türetilen `rel_trend` (%28.13) ve `instability_score` (%8.98) değişkenleri tek başlarına toplam model öneminin **%37.1'ini** oluşturarak özellik mühendisliği adımının karar ağaçları üzerindeki doğrudan katkısını doğrulamıştır.
 
----
 
-## 4. Literatür ile Metodolojik Karşılaştırma (Pekel Ozmen & Ozcan, 2022)
 
-**Pekel Ozmen ve Ozcan (2022)**, aynı perakende çalışan veri seti üzerinde sayısal öznitelikleri yapay görüntü matrislerine dönüştürerek Evrişimli Sinir Ağları (CNN) ile Kümeleme ve Karar Ağaçları Topluluğu (ECDT) modelleri geliştirmiş; model başarımını tek seferlik **70:30 holdout** eğitim/test bölünmesiyle raporlamıştır.
-
-Bu çalışmanın referans makaleden ayrışan başlıca metodolojik üstünlükleri ve farklılıkları şunlardır:
-1. **Tablosal Temsil ve Yorumlanabilir Özellik Mühendisliği:** Tablosal veriyi 2 boyutlu görüntü matrisine dönüştürmenin getirebileceği bilgi kaybı ve yorumlanabilirlik güçlüğü yerine, doğrudan satış dinamiklerini yansıtan anlamlı oran ve etkileşim terimleri (`rel_trend`, `instability_score`, `family_load`) üretilmiştir.
-2. **Sızıntısız Değerlendirme ve Çapraz Geçerleme Güvenilirliği:** Tek bir rastgele 70:30 bölünmesine bağlı varyans riski yerine, sızıntısız `Pipeline` içinde **5 katlı katmanlı çapraz geçerleme (`StratifiedKFold`)** uygulanmış ve tüm metrikler katlar arası standart sapmalarıyla (`± std`) birlikte raporlanmıştır.
-3. **Çok Boyutlu Metrik Analizi:** Sınıf dağılımının (%59.14 / %40.86) tek başına doğruluk (*Accuracy*) metriğini yanıltma riskine karşı `Precision`, `Recall`, `F1-Score`, `ROC-AUC` ve out-of-fold karışıklık matrisi bütüncül biçimde değerlendirilmiştir.
-
----
-
-## 5. Depo Yapısı ve Çalıştırma
+## 4. Depo Yapısı ve Çalıştırma
 
 ```text
 .
